@@ -46,6 +46,8 @@ If the range works, apply knowing that an offer anywhere in it is fair. Where yo
 
 ## Questions
 
-**Does the law require a salary in adverts?** Not yet in Great Britain. The government consulted in 2026 on whether adverts should have to show pay. If a legal rule arrives and differs from 1.5×, this commitment will be reviewed. Until then, 1.5× is good practice, not law.
+**Does the law require a salary in adverts?** Not yet, but it's coming. On 5 November 2026 the government [announced a "say what you pay" law](https://www.gov.uk/government/news/new-say-what-you-pay-law-to-help-young-people-into-work) that will make all employers publish salaries in job adverts. There's no start date yet. Future Tech Jobs keeps [a guide to the law](https://futuretechjobs.co.uk/guides/pay-transparency) up to date.
+
+**Will the law set how wide a range can be?** That isn't decided. If a legal rule arrives and differs from 1.5×, this commitment will be reviewed. Until then, 1.5× is good practice, not law.
 
 **What if pay is negotiable?** Then say the range you'd negotiate within. That's what a range is.
